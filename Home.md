@@ -1,1 +1,14 @@
-Welcome to the ComfyUI-Blender wiki!
+# Usage
+
+1. In ComfyUI, create a workflow using the Blender nodes (see workflow examples in this repository).
+
+    * The Blender nodes are used to define the inputs and outputs to be displayed in the Blender add-on.
+    * The title of the nodes are used as labels in the Blender add-on panel.
+
+![Screenshot ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/screenshot_comfyui.png)
+
+2. Export the workflow JSON file **in API format**: `Workflow` > `Export (API)`.
+
+3. In Blender, import the workflow JSON file (make sure it is in API format): Press `N` > `ComfyUI` > `Import Workflow`.
+
+4. Update the inputs and click on **Run Workflow**.
