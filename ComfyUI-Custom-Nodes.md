@@ -4,16 +4,16 @@ Input nodes
 * [Blender Input Combo](#blender-input-combo)
 * Blender Input Float
 * Blender Input Integer
-* Blender Input Load 3D
-* Blender Input Load Image
+* [Blender Input Load 3D](#blender-input-load-3d)
+* [Blender Input Load Image](#blender-input-load-image)
 * Blender Input Seed
-* Blender Input String
-* Blender Input String Multiline
+* [Blender Input String](#blender-input-string)
+* [Blender Input String Multiline](#blender-input-string-multiline)
 
 Output nodes
 
 * Blender Output Download 3D
-* Blender Output Save Imag
+* Blender Output Save Image
 
 # Blender Input Combo
 
@@ -37,8 +37,14 @@ The node `Blender Input Load Image` provides the following features in Blender:
 * **Render Depth Map**: Render a depth map from the camera.
 * **Render Lineart**: Render a lineart from the camera.
 
-# Blender Input String & Blender Input String Multiline
+# Blender Input String
 
-The nodes `Blender Input String` & `Blender Input String Multiline` provide the following settings in ComfyUI:
+The nodes `Blender Input String` provides the following settings in ComfyUI:
+
+* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is particularly useful for input file paths that are contained in subfolders.
+
+# Blender Input String Multiline
+
+The node `Blender Input String Multiline` provides the following settings in ComfyUI:
 
 * **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is particularly useful for input file paths that are contained in subfolders.
