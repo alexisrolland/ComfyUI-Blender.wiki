@@ -95,10 +95,10 @@ The ComfyUI node provides the following settings:
 * **model_file**: Widget that receives the path where the `.obj` file was uploaded on the ComfyUI server.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 
-The Blender add-on panel input provides the following features:
+The input panel of the Blender add-on panel provides the following features:
 
-* **Prepare 3D Model**: A button to prepare the 3D model to send to the ComfyUI server. Select one or multiple meshes from the Blender scene and click on the button. This exports the selected meshes into an `.obj` file in the inputs folder of the Blender add-on. When clicking on **Run Workflow**, the `.obj` file is uploaded on the ComfyUI server in the folder `inputs/3d/`.
-* **Import 3D Model**: Import the prepared 3D model into the Blender scene.
+* **Prepare 3D Model**: A button to prepare the input 3D model to send to the ComfyUI server. Select one or multiple meshes from the Blender scene and click on the button. This exports the selected meshes into an `.obj` file in the inputs folder of the Blender add-on. When clicking on **Run Workflow**, the `.obj` file is uploaded on the ComfyUI server in the folder `inputs/3d/`.
+* **Import 3D Model**: Import the input 3D model into the Blender scene.
 * **Open File Browser**: Open the inputs folder in the file browser.
 * **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
@@ -117,7 +117,7 @@ The ComfyUI node provides the following settings:
 * **choose file to upload**: Button to upload an image on ComfyUI server.
 * Note the mask feature is not supported yet
 
-The Blender add-on panel input provides the following features:
+The input panel of the Blender add-on panel provides the following features:
 
 * **Import Image**: Import a custom image to send to the ComfyUI server.
 * **Render View**: Render an image from the camera.
@@ -150,7 +150,7 @@ The ComfyUI node provides the following settings:
 * **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648`.
 * **step**: Defines how much the value changes when increasing or decreasing the input value.
 
-The Blender add-on panel input provides the following features:
+The input panel of the Blender add-on panel provides the following features:
 
 * **Lock Seed**: Fix the seed value sent to the ComfyUI server. If `False`, a new seed value is randomly generated when clicking on **Run Workflow**.
 
@@ -186,10 +186,36 @@ The ComfyUI node provides the following settings:
 
 # Output Nodes
 
+* **Open File Browser**: Open the inputs folder in the file browser.
+
 ## Blender Output Download 3D
 
 The node `Blender Output Download 3D` displays a 3D model output in the Blender add-on panel.
 
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_download_3d_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_download_3d.png) |
+
+The ComfyUI node provides the following settings:
+
+* **model_file**: Input socket that receives the relative path to the 3D model file from the `output/` folder of the ComfyUI server (ex: `3d/3d_model.obj`).
+
+The output panel of the Blender add-on provides the following features:
+
+* **Import 3D Model**: Import the output 3D model into the Blender scene.
+* **Delete Output**: Delete the output from the Blender add-on panel. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
+
 ## Blender Output Save Image
 
 The node `Blender Output Save Image` displays an image output in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_image_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_image.png) |
+
+The ComfyUI node provides the same features as the native Save Image node. It inherits from the ComfyUI Python class `nodes.SaveImage`.
+
+The output panel of the Blender add-on provides the following features:
+
+* **Open Image**: Open the output image in the image editor.
+* **Delete Output**: Delete the output from the Blender add-on panel and from the Blender file. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
