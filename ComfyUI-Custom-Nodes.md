@@ -186,7 +186,11 @@ The ComfyUI node provides the following settings:
 
 # Output Nodes
 
-* **Open File Browser**: Open the inputs folder in the file browser.
+The output panel of the Blender add-on provides the following features:
+
+* **Open File Browser**: Open the `outputs/` folder in the file browser.
+* **Switch Output Layout (List)**: Switch the display of the outputs to a list.
+* **Switch Output Layout (Thumbnail)**: Switch the display of the outputs to thumbnails.
 
 ## Blender Output Download 3D
 
