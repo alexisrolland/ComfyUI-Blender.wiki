@@ -1,4 +1,4 @@
-List of ComfyUI custom nodes and their corresponding display in the Blender add-on panel.
+List of ComfyUI custom nodes and their corresponding features in the Blender add-on.
 
 [Input Nodes](#input-nodes)
 
