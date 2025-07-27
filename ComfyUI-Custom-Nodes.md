@@ -12,7 +12,7 @@ List of ComfyUI custom nodes and their corresponding display in the Blender add-
 * [Blender Input String](#blender-input-string)
 * [Blender Input String Multiline](#blender-input-string-multiline)
 
-[Output nodes](#ouput-nodes)
+[Output Nodes](#ouput-nodes)
 
 * [Blender Output Download 3D](#blender-output-download-3d)
 * [Blender Output Save Image](#blender-output-save-image)
