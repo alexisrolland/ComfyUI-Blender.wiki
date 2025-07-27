@@ -6,7 +6,7 @@ Input nodes
 * [Blender Input Integer](#blender-input-integer)
 * [Blender Input Load 3D](#blender-input-load-3d)
 * [Blender Input Load Image](#blender-input-load-image)
-* Blender Input Seed
+* [Blender Input Seed](#blender-input-seed)
 * [Blender Input String](#blender-input-string)
 * [Blender Input String Multiline](#blender-input-string-multiline)
 
@@ -19,8 +19,8 @@ Output nodes
 
 The node `Blender Input Boolean` displays a **checkbox** in the Blender add-on panel.
 
-| ComfyUI Node | Blender Input |
-|--------------|---------------|
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_boolean_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_boolean.png) |
 
 The ComfyUI node provides the following settings:
@@ -33,46 +33,46 @@ The ComfyUI node provides the following settings:
 
 The node `Blender Input Combo` displays a **combo box** (aka a dropdown list) in the Blender add-on panel.
 
-| ComfyUI Node | Blender Input |
-|--------------|---------------|
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_combo_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_combo.png) |
 
 The ComfyUI node provides the following settings:
 
 * **value**: Widget that receives the value from the Blender add-on panel input.
-* **order**: Indicate in which order the input should be displayed in the Blender add-on panel.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 * **list**: The list of values that will be displayed in the combo box in the Blender add-on panel (one item per line).
-* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is particularly useful for lists of models that are contained in subfolders.
+* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is useful for file paths that are contained in subfolders.
 
 # Blender Input Float
 
-The node `Blender Input Float` displays a **float input** in the Blender add-on panel.
+The node `Blender Input Float` displays a **float** input in the Blender add-on panel.
 
-| ComfyUI Node | Blender Input |
-|--------------|---------------|
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_float_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_float.png) |
 
 The ComfyUI node provides the following settings:
 
 * **value**: Widget that receives the value from the Blender add-on panel input.
-* **order**: Indicate in which order the input should be displayed in the Blender add-on panel.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 * **min**: Minimum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `-2147483648.00`.
 * **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648.00`.
 
 # Blender Input Integer
 
-The node `Blender Input Integer` displays an **integer input** in the Blender add-on panel.
+The node `Blender Input Integer` displays an **integer** input in the Blender add-on panel.
 
-| ComfyUI Node | Blender Input |
-|--------------|---------------|
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_integer_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_integer.png) |
 
 The ComfyUI node provides the following settings:
 
 * **value**: Widget that receives the value from the Blender add-on panel input.
-* **order**: Indicate in which order the input should be displayed in the Blender add-on panel.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 * **min**: Minimum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `-2147483648`.
 * **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648`.
@@ -82,39 +82,100 @@ The ComfyUI node provides the following settings:
 
 The node `Blender Input Load 3D` displays a custom input in the Blender add-on panel.
 
-| ComfyUI Node | Blender Input |
-|--------------|---------------|
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_3d_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_3d.png) |
 
 The ComfyUI node provides the following settings:
 
-* **model_file**: Widget that receives the path where the `.obj` file was uploaded on the ComfyUI server (ex: `3d/3d_model.obj`).
-* **order**: Indicate in which order the input should be displayed in the Blender add-on panel.
+* **model_file**: Widget that receives the path where the `.obj` file was uploaded on the ComfyUI server.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 
-The input in the Blender add-on provides the following features:
+The Blender add-on panel input provides the following features:
 
-* **Prepare 3D Model**: A button to prepare the 3D model that should be sent to the ComfyUI server. Select one or multiple meshes from the Blender scene and click on the button. This exports the selected meshed into an `.obj` file in the inputs folder of the Blender add-on. When clicking on **Run Workflow**, the `.obj` file is uploaded on the ComfyUI server in the folder `inputs/3d/`.
+* **Prepare 3D Model**: A button to prepare the 3D model to send to the ComfyUI server. Select one or multiple meshes from the Blender scene and click on the button. This exports the selected meshes into an `.obj` file in the inputs folder of the Blender add-on. When clicking on **Run Workflow**, the `.obj` file is uploaded on the ComfyUI server in the folder `inputs/3d/`.
 * **Import 3D Model**: Import the prepared 3D model into the Blender scene.
-* **Open File Browser**: Open the Blender add-on inputs folder in a file browser.
-* **Delete Input**: Delete the prepared 3D model.
+* **Open File Browser**: Open the inputs folder in the file browser.
+* **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
 # Blender Input Load Image
 
-The node `Blender Input Load Image` provides the following features in Blender:
+The node `Blender Input Load Image` displays a custom input in the Blender add-on panel.
 
-* **Import Image**: Import a custom image.
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_image_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_image.png) |
+
+The ComfyUI node provides the following settings:
+
+* **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **choose file to upload**: Button to upload an image on ComfyUI server.
+* Note the mask feature is not supported yet
+
+The Blender add-on panel input provides the following features:
+
+* **Import Image**: Import a custom image to send to the ComfyUI server.
 * **Render View**: Render an image from the camera.
 * **Render Depth Map**: Render a depth map from the camera.
 * **Render Lineart**: Render a lineart from the camera.
+* **Open Image**: Open the input image in the image editor.
+* **Open File Browser**: Open the inputs folder in the file browser.
+* **Delete Input**: Delete the input image file.
+
+Examples of input images:
+
+| Render | Depth Map | Lineart |
+|--------|-----------|---------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/render.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/depth_map.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/lineart.png) |
+
+# Blender Input Seed
+
+The node `Blender Input Seed` displays a custom input in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_seed_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_seed.png) |
+
+The ComfyUI node provides the following settings:
+
+* **value**: Widget that receives the value from the Blender add-on panel input.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
+* **min**: Minimum value that can be set by the user for the input in the Blender add-on panel. The hard limit is set to 0.
+* **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648`.
+* **step**: Defines how much the value changes when increasing or decreasing the input value.
+
+The Blender add-on panel input provides the following features:
+
+* **Lock Seed**: Fix the seed value sent to the ComfyUI server. If `False`, a new seed value is randomly generated when clicking on **Run Workflow**.
 
 # Blender Input String
 
-The nodes `Blender Input String` provides the following settings in ComfyUI:
+The node `Blender Input String` displays a **text** input in the Blender add-on panel.
 
-* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is particularly useful for input file paths that are contained in subfolders.
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string.png) |
+
+The ComfyUI node provides the following settings:
+
+* **value**: Widget that receives the value from the Blender add-on panel input.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
+* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is useful for file paths that are contained in subfolders.
 
 # Blender Input String Multiline
 
-The node `Blender Input String Multiline` provides the following settings in ComfyUI:
+The node `Blender Input String Multiline` displays a **text** input in the Blender add-on panel. Blender does not support the display of multiline input fields but the input can contain a multiline string.
 
-* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is particularly useful for input file paths that are contained in subfolders.
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string_multiline_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string.png) |
+
+The ComfyUI node provides the following settings:
+
+* **value**: Widget that receives the value from the Blender add-on panel input.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
+* **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is useful for file paths that are contained in subfolders.
