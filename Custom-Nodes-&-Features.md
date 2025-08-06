@@ -81,6 +81,8 @@ The ComfyUI node provides the following settings:
 * **min**: Minimum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `-2147483648`.
 * **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648`.
 * **step**: Defines how much the value changes when increasing or decreasing the input value.
+* **camera_width** : Display a button to set/get the camera width.
+* **camera_height** : Display a button to set/get the camera height.
 
 ## Blender Input Load 3D
 
