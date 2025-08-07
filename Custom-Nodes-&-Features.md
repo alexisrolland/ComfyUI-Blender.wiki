@@ -220,7 +220,7 @@ The node `Blender Output Save GLB` displays a 3D model output in the Blender add
 |--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_glb_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_glb.png) |
 
-The ComfyUI node provides the same features as the native Save GLB node. It inherits from the ComfyUI Python class `nodes.SaveGLB`.
+The ComfyUI node provides the same features as the native Save GLB node. It inherits from the ComfyUI Python class `comfy_extras.nodes_hunyuan3d.SaveGLB`.
 
 The output panel of the Blender add-on provides the following features:
 
