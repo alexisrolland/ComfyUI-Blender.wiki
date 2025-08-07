@@ -15,6 +15,7 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 [Output Nodes](#output-nodes)
 
 * [Blender Output Download 3D](#blender-output-download-3d)
+* [Blender Output Save GLB](#blender-output-save-glb)
 * [Blender Output Save Image](#blender-output-save-image)
 
 # Input Nodes
@@ -205,6 +206,21 @@ The node `Blender Output Download 3D` displays a 3D model output in the Blender 
 The ComfyUI node provides the following settings:
 
 * **model_file**: Input socket that receives the relative path to the 3D model file from the `output/` folder of the ComfyUI server (ex: `3d/3d_model.obj`).
+
+The output panel of the Blender add-on provides the following features:
+
+* **Import 3D Model**: Import the output 3D model into the Blender scene.
+* **Delete Output**: Delete the output from the Blender add-on panel. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
+
+## Blender Output Save GLB
+
+The node `Blender Output Save GLB` displays a 3D model output in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_glb_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_save_glb.png) |
+
+The ComfyUI node provides the same features as the native Save GLB node. It inherits from the ComfyUI Python class `nodes.SaveGLB`.
 
 The output panel of the Blender add-on provides the following features:
 
