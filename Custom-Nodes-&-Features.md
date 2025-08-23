@@ -124,7 +124,7 @@ The input panel of the Blender add-on panel provides the following features:
 * **glb**: A button to upload the input 3D model to the ComfyUI server, as a `.glb` file. Select one or multiple meshes from the Blender scene and click on the button.
 * **obj**: A button to upload the input 3D model to the ComfyUI server, as an `.obj` file.
 * **Open File Browser**: Open the inputs folder in the file browser.
-* **<input file name>**: Clicking on the input file name imports the 3D model into the Blender scene.
+* **Input File Name**: Clicking on the input file name imports the 3D model into the Blender scene.
 * **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
 ## Blender Input Load Image
@@ -149,8 +149,8 @@ The input panel of the Blender add-on panel provides the following features:
 * **Render View**: Render an image from the camera.
 * **Render Depth Map**: Render a depth map from the camera.
 * **Render Lineart**: Render a lineart from the camera.
-* **Open Image**: Open the input image in the image editor.
 * **Open File Browser**: Open the inputs folder in the file browser.
+* **Input File Name**: Clicking on the input file name opens the image in the image editor.
 * **Delete Input**: Delete the input image file.
 
 Examples of input images:
@@ -266,4 +266,5 @@ The ComfyUI node provides the same features as the native Save Image node. It in
 The output panel of the Blender add-on provides the following features:
 
 * **Open Image**: Open the output image in the image editor.
+* **Import Workflow**: Reload the workflow used to generate the image.
 * **Delete Output**: Delete the output from the Blender add-on panel and from the Blender file. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
