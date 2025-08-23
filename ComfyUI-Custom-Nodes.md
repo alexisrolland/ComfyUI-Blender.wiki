@@ -123,7 +123,7 @@ The input panel of the Blender add-on panel provides the following features:
 
 * **glb**: A button to upload the input 3D model to the ComfyUI server, as a `.glb` file. Select one or multiple meshes from the Blender scene and click on the button.
 * **obj**: A button to upload the input 3D model to the ComfyUI server, as an `.obj` file.
-* **Open File Browser**: Open the inputs folder in the file browser.
+* **Open Inputs Folder**: Open the inputs folder in the file browser.
 * **Input File Name**: Clicking on the input file name imports the 3D model into the Blender scene.
 * **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
@@ -149,7 +149,7 @@ The input panel of the Blender add-on panel provides the following features:
 * **Render View**: Render an image from the camera.
 * **Render Depth Map**: Render a depth map from the camera.
 * **Render Lineart**: Render a lineart from the camera.
-* **Open File Browser**: Open the inputs folder in the file browser.
+* **Open Inputs Folder**: Open the inputs folder in the file browser.
 * **Input File Name**: Clicking on the input file name opens the image in the image editor.
 * **Delete Input**: Delete the input image file.
 
@@ -217,7 +217,7 @@ The ComfyUI node provides the following settings:
 
 The output panel of the Blender add-on provides the following features:
 
-* **Open File Browser**: Open the `outputs/` folder in the file browser.
+* **Open Outputs Folder**: Open the `outputs/` folder in the file browser.
 * **Switch Output Layout (List)**: Switch the display of the outputs to a list.
 * **Switch Output Layout (Thumbnail)**: Switch the display of the outputs to thumbnails.
 
