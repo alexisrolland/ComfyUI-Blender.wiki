@@ -5,6 +5,7 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 * [Blender Input Boolean](#blender-input-boolean)
 * [Blender Input Combo](#blender-input-combo)
 * [Blender Input Float](#blender-input-float)
+* [Blender Input Group](#blender-input-group)
 * [Blender Input Integer](#blender-input-integer)
 * [Blender Input Load 3D](#blender-input-load-3d)
 * [Blender Input Load Image](#blender-input-load-image)
@@ -30,6 +31,7 @@ The node `Blender Input Boolean` displays a **checkbox** in the Blender add-on p
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input should be displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
@@ -44,11 +46,12 @@ The node `Blender Input Combo` displays a **combo box** (aka a dropdown list) in
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
-* **list**: The list of values that will be displayed in the combo box in the Blender add-on panel (one item per line).
 * **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is useful for file paths that are contained in subfolders.
+* **list**: The list of values that will be displayed in the combo box in the Blender add-on panel (one item per line).
 
 ## Blender Input Float
 
@@ -60,11 +63,27 @@ The node `Blender Input Float` displays a **float** input in the Blender add-on 
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 * **min**: Minimum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `-2147483648.00`.
 * **max**: Maximum value that can be set by the user for the input in the Blender add-on panel. The hard limit in Blender is `2147483648.00`.
+
+## Blender Input Group
+
+The node `Blender Input Group` allows to group multiple inputs into a box in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_group_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_group.png) |
+
+The ComfyUI node provides the following settings:
+
+* **order**: Indicate in which order the group is displayed in the Blender add-on panel.
+* **show_title**: The title of the node will be displayed as a label above the group in the Blender add-on panel.
+* **compact**: Inputs in the group will be displayed in a compact layout in the Blender add-on panel.
+* **group**: Output socket to connect the group node with other input nodes.
 
 ## Blender Input Integer
 
@@ -76,6 +95,7 @@ The node `Blender Input Integer` displays an **integer** input in the Blender ad
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
@@ -95,14 +115,16 @@ The node `Blender Input Load 3D` displays a custom input in the Blender add-on p
 
 The ComfyUI node provides the following settings:
 
-* **model_file**: Widget that receives the path where the `.obj` file was uploaded on the ComfyUI server.
+* **group**: Input socket to connect the node to a parent group node.
+* **model_file**: Widget that receives the path where the 3D model file was uploaded on the ComfyUI server.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 
 The input panel of the Blender add-on panel provides the following features:
 
-* **Prepare 3D Model**: A button to prepare the input 3D model to send to the ComfyUI server. Select one or multiple meshes from the Blender scene and click on the button. This exports the selected meshes into an `.obj` file in the inputs folder of the Blender add-on. When clicking on **Run Workflow**, the `.obj` file is uploaded on the ComfyUI server in the folder `inputs/3d/`.
-* **Import 3D Model**: Import the input 3D model into the Blender scene.
+* **glb**: A button to upload the input 3D model to the ComfyUI server, as a `.glb` file. Select one or multiple meshes from the Blender scene and click on the button.
+* **obj**: A button to upload the input 3D model to the ComfyUI server, as an `.obj` file.
 * **Open File Browser**: Open the inputs folder in the file browser.
+* **<input file name>**: Clicking on the input file name imports the 3D model into the Blender scene.
 * **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
 ## Blender Input Load Image
@@ -115,6 +137,7 @@ The node `Blender Input Load Image` displays a custom input in the Blender add-o
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **choose file to upload**: Button to upload an image on ComfyUI server.
@@ -146,6 +169,7 @@ The node `Blender Input Seed` displays a custom input in the Blender add-on pane
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
@@ -167,6 +191,7 @@ The node `Blender Input String` displays a **text** input in the Blender add-on 
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
@@ -182,6 +207,7 @@ The node `Blender Input String Multiline` displays a **text** input in the Blend
 
 The ComfyUI node provides the following settings:
 
+* **group**: Input socket to connect the node to a parent group node.
 * **value**: Widget that receives the value from the Blender add-on panel input.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
