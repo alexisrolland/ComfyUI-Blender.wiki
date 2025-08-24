@@ -81,8 +81,8 @@ The node `Blender Input Group` allows to group multiple inputs into a box in the
 The ComfyUI node provides the following settings:
 
 * **order**: Indicate in which order the group is displayed in the Blender add-on panel.
-* **show_title**: The title of the node will be displayed as a label above the group in the Blender add-on panel.
-* **compact**: Inputs in the group will be displayed in a compact layout in the Blender add-on panel.
+* **show_title**: If `True`, the title of the node will be displayed as a label above the group in the Blender add-on panel.
+* **compact**: If `True`, inputs in the group will be displayed in a compact layout in the Blender add-on panel.
 * **group**: Output socket to connect the group node with other input nodes.
 
 ## Blender Input Integer
