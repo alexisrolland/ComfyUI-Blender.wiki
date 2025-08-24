@@ -1,5 +1,3 @@
-> Page is work in progress
-
 List of features in the Blender add-on.
 
 [Panels](#panels)
