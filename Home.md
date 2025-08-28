@@ -9,7 +9,7 @@
 
 2. Run the workflow to confirm it executes properly.
 
-3. Export the workflow JSON file **in API format**: `Workflow` > `Export (API)`.
+3. Export the workflow JSON file **in API format**: Top Left Menu > `File` > `Export (API)`.
 
 4. In Blender, import the workflow JSON file (make sure it is in API format): Press `N` > `ComfyUI` > `Import Workflow`.
 
