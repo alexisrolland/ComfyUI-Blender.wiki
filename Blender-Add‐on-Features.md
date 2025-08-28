@@ -12,7 +12,7 @@ List of features in the Blender add-on.
 
 The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Workflow`.
 
-- **Use .blend file location**: If `True`, the workflow, input and output files are stored in the same folder as the .blend file. This require the .blend file to be saved first.
+- **Use .blend file location**: If `True`, the workflow, input and output files are stored in the same folder as the .blend file. This requires the .blend file to be saved first.
 - **Show add-on preferences**: Display the add-on preferences window. This is the same as `Edit` > `Preferences` > `Add-ons`.
 - **Import Workflow**: Open a select file window to import a workflow.
   - **The workflow must be in ComfyUI API format.**
@@ -28,12 +28,12 @@ The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `W
 
 ## Inputs
 
-The inputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Workflow`.
+The inputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Inputs`.
 
 The inputs panel is automatically composed according to the nodes contained in the selected workflow. For more details about the possible inputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
 
 ## Outputs
 
-The outputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Workflow`.
+The outputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Outputs`.
 
-The outputs panel displays the output generated according to the nodes contained in the selected workflow. For more details about the possible outputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
+The outputs panel displays the generated outputs according to the nodes contained in the selected workflow. For more details about the possible outputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
