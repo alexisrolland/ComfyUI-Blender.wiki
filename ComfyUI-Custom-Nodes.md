@@ -8,7 +8,10 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 * [Blender Input Group](#blender-input-group)
 * [Blender Input Integer](#blender-input-integer)
 * [Blender Input Load 3D](#blender-input-load-3d)
+* [Blender Input Load Checkpoint](#blender-input-load-checkpoint)
+* [Blender Input Load Diffusion Model](#blender-input-load-diffusion-model)
 * [Blender Input Load Image](#blender-input-load-image)
+* [Blender Input Load LoRA](#blender-input-load-lora)
 * [Blender Input Seed](#blender-input-seed)
 * [Blender Input String](#blender-input-string)
 * [Blender Input String Multiline](#blender-input-string-multiline)
@@ -127,6 +130,14 @@ The input panel of the Blender add-on panel provides the following features:
 * **Input File Name**: Clicking on the input file name imports the 3D model into the Blender scene.
 * **Delete Input**: Delete the input `.obj` file containing the prepared 3D model.
 
+## Blender Input Load Checkpoint
+
+To be documented
+
+## Blender Input Load Diffusion Model
+
+To be documented
+
 ## Blender Input Load Image
 
 The node `Blender Input Load Image` displays a custom input in the Blender add-on panel.
@@ -158,6 +169,10 @@ Examples of input images:
 | Render | Depth Map | Lineart |
 |--------|-----------|---------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/render.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/depth_map.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/lineart.png) |
+
+## Blender Input Load LoRA
+
+To be documented
 
 ## Blender Input Seed
 
