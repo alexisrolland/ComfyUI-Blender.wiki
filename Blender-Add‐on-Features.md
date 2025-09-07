@@ -1,10 +1,37 @@
 List of features in the Blender add-on.
 
+[Add-on Preferences](#add-on-preferences)
 [Panels](#panels)
 
 * [Workflow](#workflow)
 * [Inputs](#inputs)
 * [Outputs](#outputs)
+
+# Add-on Preferences
+
+The add-on preferences are available from the small gear icon in the workflow panel, or from Blender menu `Edit` > `Preferences` > `Add-ons` > `ComfyUI-Blender`.
+
+![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/addon_preferences.png)
+
+- **Client Id**: Unique identifier generated when the add-on is registered. It is used to identify the Blender add-on when communicating with the ComfyUI server.
+  - It is used when creating the WebSocket connection with the ComfyUI server.
+  - It is added to the payload key `client_id` when sending a workflow the ComfyUI server endpoint `/prompt`.
+  - It can be manually edited to use a custom value rather than the unique identifier automatically generated.
+- **Server Address**: URL of the ComfyUI server.
+- **Custom HTTP Headers**: This can be used to add custom HTTP headers to the requests sent to the ComfyUI server.
+- **Debug Mode**: Display additional logs in Blender system console, in particular all the WebSocket messages received from the ComfyUI server.
+- **Base Folder**: Folder path where workflow, input and output folders are created.
+  - The default base folder path is `C:\Users\{your_user}\AppData\Roaming\Blender Foundation\Blender\data\comfyui_blender`.
+  - It can be manually edited to use a custom path.
+- **Inputs Folder**: Folder path where input files are stored
+  - The default inputs folder path is the Base Folder path + `\inputs`.
+  - It can be manually edited to use a custom path.
+- **Outputs Folder**: Folder path where output files are stored
+  - The default outputs folder path is the Base Folder path + `\outputs`.
+  - It can be manually edited to use a custom path.
+- **Workflows Folder**: Folder path where workflow files are stored
+  - The default workflows folder path is the Base Folder path + `\workflows`.
+  - It can be manually edited to use a custom path.
 
 # Panels
 
