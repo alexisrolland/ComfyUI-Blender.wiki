@@ -132,7 +132,7 @@ The input panel of the Blender add-on panel provides the following features:
 
 ## Blender Input Load Checkpoint
 
-The node `Blender Input Load Checkpoints` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of diffusion models available on the ComfyUI server in the folder `./ComfyUI/models/checkpoints`. Models loaded via `extra_model_paths.yaml` are also supported.
+The node `Blender Input Load Checkpoints` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of checkpoints available on the ComfyUI server in the folder `./ComfyUI/models/checkpoints`. Models loaded via `extra_model_paths.yaml` are also supported.
 
 | ComfyUI Node | Blender Add-on |
 |--------------|----------------|
