@@ -1,6 +1,6 @@
 Step-by-step guide for installing the ComfyUI-Blender add-on. If you are new to ComfyUI, refer to the original [ComfyUI](https://github.com/comfyanonymous/ComfyUI) repository to get started.
 
-### ComfyUI Setup
+# ComfyUI Setup
 
 > **Make sure you have the latest version of ComfyUI.**
 > At the time of writing this, the latest version was ComfyUI `v0.3.57`.
@@ -15,7 +15,7 @@ git clone https://github.com/alexisrolland/ComfyUI-Blender.git
 
 If the ComfyUI server runs on a different machine than the Blender client, it must be started with the argument `--listen`. See ComfyUI documentation: [Setting Up LAN Access for ComfyUI](https://docs.comfy.org/installation/comfyui_portable_windows#2-setting-up-lan-access-for-comfyui-portable).
 
-### Install Blender Add-on
+# Install Blender Add-on
 
 > **Make sure you have a recent version of Blender.**
 > The add-on has been developed for Blender `v4.5` and above.
