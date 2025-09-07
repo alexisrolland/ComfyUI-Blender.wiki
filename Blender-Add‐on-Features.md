@@ -88,6 +88,6 @@ The add-on provides a couple of features in Blender's File Browser:
   - Inputs Folder
   - Outputs Folder
   - Workflows Folder
-- **Context Menu**: On right click on JSON, PNG or GLB file, the ComfyUI context menu provides the following actions:
-  - **Open Image**
-  - **Import Workflow**
+- **Context Menu**: On right click on a JSON, PNG or GLB file, the ComfyUI context menu provides the following actions:
+  - **Open Image**: Open the image in the image editor (works only for PNG files).
+  - **Import Workflow**: Import the workflow in the add-on (works for JSON files and PNG or GLB files if they contain a workflow in their metadata).
