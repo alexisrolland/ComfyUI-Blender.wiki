@@ -1,11 +1,16 @@
 List of features in the Blender add-on.
 
 [Add-on Preferences](#add-on-preferences)
+
 [Panels](#panels)
 
 * [Workflow](#workflow)
 * [Inputs](#inputs)
 * [Outputs](#outputs)
+
+[Menus](#menus)
+
+* [File Browser](#file-browser)
 
 # Add-on Preferences
 
@@ -70,3 +75,19 @@ The inputs panel is automatically composed according to the nodes contained in t
 The outputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Outputs`.
 
 The outputs panel displays the generated outputs according to the nodes contained in the selected workflow. For more details about the possible outputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
+
+# Menus
+
+## File Browser
+
+The add-on provides a couple of features in Blender's File Browser:
+
+![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/menu_file_browser.png)
+
+- **Folders Shortcuts**: The ComfyUI panel in the left column of the file browser displays shortcuts to access the add-on folders:
+  - Inputs Folder
+  - Outputs Folder
+  - Workflows Folder
+- **Context Menu**: On right click on JSON, PNG or GLB file, the ComfyUI context menu provides the following actions:
+  - **Open Image**
+  - **Import Workflow**
