@@ -132,11 +132,31 @@ The input panel of the Blender add-on panel provides the following features:
 
 ## Blender Input Load Checkpoint
 
-To be documented
+The node `Blender Input Load Checkpoints` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of diffusion models available on the ComfyUI server in the folder `./ComfyUI/models/checkpoints`. Models loaded via `extra_model_paths.yaml` are also supported.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_checkpoint_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_checkpoint.png) |
+
+The ComfyUI node provides the same features as the native Load Checkpoint node. It inherits from the ComfyUI Python class `nodes.CheckpointLoaderSimple`. In addition, the node provides the following settings:
+
+* **group**: Input socket to connect the node to a parent group node.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
 
 ## Blender Input Load Diffusion Model
 
-To be documented
+The node `Blender Input Load Diffusion Model` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of diffusion models available on the ComfyUI server in the folder `./ComfyUI/models/diffusion_models`. Models loaded via `extra_model_paths.yaml` are also supported.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_diffusion_model_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_diffusion_model.png) |
+
+The ComfyUI node provides the same features as the native Load Diffusion Model node. It inherits from the ComfyUI Python class `nodes.UNETLoader`. In addition, the node provides the following settings:
+
+* **group**: Input socket to connect the node to a parent group node.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
 
 ## Blender Input Load Image
 
@@ -172,7 +192,17 @@ Examples of input images:
 
 ## Blender Input Load LoRA
 
-To be documented
+The node `Blender Input Load LoRA` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of LoRA models available on the ComfyUI server, in the folder `./ComfyUI/models/loras`. Models loaded via `extra_model_paths.yaml` are also supported.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_lora_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_lora.png) |
+
+The ComfyUI node provides the same features as the native Lora Loader Model Only node. It inherits from the ComfyUI Python class `nodes.LoraLoaderModelOnly`. In addition, the node provides the following settings:
+
+* **group**: Input socket to connect the node to a parent group node.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
 
 ## Blender Input Seed
 
