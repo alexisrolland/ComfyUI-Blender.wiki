@@ -15,7 +15,8 @@ The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `W
 ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/panel_workflow.png)
 
 - **Use .blend file location**: If `True`, the workflow, input and output files are stored in the same folder as the .blend file. This requires the .blend file to be saved first.
-- **Connected / Disconnected**: Display the connection status with the ComfyUI server. When clicked, display a menu to connect to or disconnect from the ComfyUI server.
+- **Connected / Disconnected**: Display the connection status with the ComfyUI server.
+  - On click, display a menu to connect to or disconnect from the ComfyUI server.
 - **Show add-on preferences**: Display the add-on preferences window. This is the same as `Edit` > `Preferences` > `Add-ons`.
 - **Import Workflow**: Open a select file window to import a workflow.
   - **The workflow must be in ComfyUI API format.**
