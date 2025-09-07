@@ -22,4 +22,10 @@
 
 5. Update the inputs and click on **Run Workflow**.
 
-![Screenshot Blender](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/screenshot_blender.jpg)
+## Example
+
+Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I reuse the generated image to generate a 3D mesh using Hunyuan 3D v2.0.
+
+![Screenshot Blender ControlNet](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_controlnet.png)
+
+![Screenshot Blender 3D](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_3d.png)
