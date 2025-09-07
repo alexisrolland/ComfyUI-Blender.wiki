@@ -24,7 +24,7 @@
 
 ## Example
 
-Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I reuse the generated image to generate a 3D mesh using Hunyuan 3D v2.0.
+Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I reuse the generated image to generate a 3D mesh using Hunyuan 3D v2.0. I eventually back project the image on the 3D mesh.
 
 ![Screenshot Blender ControlNet](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_controlnet.png)
 
