@@ -21,3 +21,5 @@
 4. In Blender, import the workflow JSON file (make sure it is in API format): Press `N` > `ComfyUI` > `Import Workflow`.
 
 5. Update the inputs and click on **Run Workflow**.
+
+![Screenshot Blender](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/screenshot_blender.jpg)
