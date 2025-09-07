@@ -76,6 +76,11 @@ The outputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Ou
 
 The outputs panel displays the generated outputs according to the nodes contained in the selected workflow. For more details about the possible outputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
 
+- **Open Outputs Folder**: Open the outputs folder in the file browser.
+- **Switch Output Layout**: Switch the layout display mode:
+  - List mode: outputs are displayed as a list.
+  - Thumbnail mode: outputs are displayed with thumbnails.
+
 # Menus
 
 ## File Browser
