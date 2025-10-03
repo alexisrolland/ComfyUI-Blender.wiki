@@ -206,7 +206,7 @@ The ComfyUI node provides the same features as the native Lora Loader Model Only
 
 ## Blender Input Load Mask
 
-The node `Blender Input Load Mask` displays a custom input in the Blender add-on panel.
+The node `Blender Input Load Mask` displays a custom input in the Blender add-on panel. It expects an image with alpha channel (transparency). The alpha channel is used as mask.
 
 | ComfyUI Node | Blender Add-on |
 |--------------|----------------|
