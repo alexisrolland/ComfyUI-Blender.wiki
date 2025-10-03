@@ -12,6 +12,7 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 * [Blender Input Load Diffusion Model](#blender-input-load-diffusion-model)
 * [Blender Input Load Image](#blender-input-load-image)
 * [Blender Input Load LoRA](#blender-input-load-lora)
+* [Blender Input Load Mask](#blender-input-load-mask)
 * [Blender Input Seed](#blender-input-seed)
 * [Blender Input String](#blender-input-string)
 * [Blender Input String Multiline](#blender-input-string-multiline)
@@ -172,7 +173,6 @@ The ComfyUI node provides the following settings:
 * **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **choose file to upload**: Button to upload an image on ComfyUI server.
-* Note the mask feature is not supported yet
 
 The input panel of the Blender add-on panel provides the following features:
 
@@ -203,6 +203,28 @@ The ComfyUI node provides the same features as the native Lora Loader Model Only
 * **group**: Input socket to connect the node to a parent group node.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
+
+## Blender Input Load Mask
+
+The node `Blender Input Load Mask` displays a custom input in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_mask_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_mask.png) |
+
+The ComfyUI node provides the following settings:
+
+* **group**: Input socket to connect the node to a parent group node.
+* **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **choose file to upload**: Button to upload an image on ComfyUI server.
+
+The input panel of the Blender add-on panel provides the following features:
+
+* **Import Image**: Import a custom image to send to the ComfyUI server.
+* **Open Inputs Folder**: Open the inputs folder in the file browser.
+* **Input File Name**: Clicking on the input file name opens the image in the image editor.
+* **Delete Input**: Delete the input image file.
 
 ## Blender Input Seed
 
