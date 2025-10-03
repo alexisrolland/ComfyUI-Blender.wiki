@@ -7,6 +7,7 @@ List of features in the Blender add-on.
 * [Workflow](#workflow)
 * [Inputs](#inputs)
 * [Outputs](#outputs)
+* [Paint](#paint)
 
 [Menus](#menus)
 
@@ -85,12 +86,14 @@ The outputs panel displays the generated outputs according to the nodes containe
 
 The paint panel is available from the Image Editor: Press `N` > `ComfyUI` > `Paint`.
 
+![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/panel_paint.png)
+
 - Select Brush:
-  - **Mask**: A brush used to paint a mask on the area of the image to be edited. The mask correspond to the transparent area in the alpha channel.
+  - **Mask**: A brush used to paint a mask on the image. The mask is the transparent area from the alpha channel.
   - **Eraser**: A brush used to erase the mask previously painted on the image.
-- **Target Input**: A dropdown list of inputs in the selected workflow that can receive the current image. Typically inputs from the custom nodes [Blender Input Load Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-image) or [Blender Input Mask](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-mask).
+- **Target Input**: A dropdown list of inputs from the selected workflow that can receive the current image. Typically inputs from the custom nodes [Blender Input Load Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-image) or [Blender Input Mask](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-mask).
 - **Send Image to Input**: Send the image to the selected target input. The image is uploaded on the ComfyUI server and saved locally in the inputs folder.
-- **Reset Image**: Reload the current image from disk. This erase the painted mask and reset the image to its original state.
+- **Reset Image**: Reload the current image from disk. This erases the painted mask and reset the image to its original state.
 
 # Menus
 
