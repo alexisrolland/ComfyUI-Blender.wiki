@@ -358,5 +358,5 @@ The output panel of the Blender add-on provides the following features:
 * **Delete Output**: Delete the output from the Blender add-on panel and from the Blender file. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
 * **Import Image**: Import the output image in the Blender scene.
 * **Project Material**: Project the output image on the selected 3D meshes as a material.
-* **Import Workflow**: Reload the workflow used to generate the image.
+* **Import Workflow**: Reload the workflow used to generate the output.
 * **Send to Input**: Send the image to the corresponding input of the current workflow.
