@@ -337,3 +337,4 @@ The output panel of the Blender add-on provides the following features:
 * **Import Image**: Import the output image in the Blender scene.
 * **Project Material**: Project the output image on the selected 3D meshes as a material.
 * **Import Workflow**: Reload the workflow used to generate the image.
+* **Send to Input**: Send the image to the corresponding input of the current workflow.
