@@ -13,6 +13,7 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 * [Blender Input Load Image](#blender-input-load-image)
 * [Blender Input Load LoRA](#blender-input-load-lora)
 * [Blender Input Load Mask](#blender-input-load-mask)
+* [Blender Input Sampler](#blender-input-sampler)
 * [Blender Input Seed](#blender-input-seed)
 * [Blender Input String](#blender-input-string)
 * [Blender Input String Multiline](#blender-input-string-multiline)
@@ -225,6 +226,21 @@ The input panel of the Blender add-on panel provides the following features:
 * **Open Inputs Folder**: Open the inputs folder in the file browser.
 * **Input File Name**: Clicking on the input file name opens the image in the image editor.
 * **Delete Input**: Delete the input image file.
+
+## Blender Input Sampler
+
+The node `Blender Input Sampler` displays a **combo box** (aka a dropdown list) in the Blender add-on panel. The combo box contains the list of samplers available on the ComfyUI server.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_sampler_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_sampler.png) |
+
+The ComfyUI node provides the same features as the native KSampler Select node. It inherits from the ComfyUI Python class `comfy_extras.nodes_custom_sampler.KSamplerSelect`. The node provides the following settings:
+
+* **group**: Input socket to connect the node to a parent group node.
+* **sampler_name**: Widget that receives the value from the Blender add-on panel input.
+* **order**: Indicate in which order the input is displayed in the Blender add-on panel.
+* **default**: Default value of the input in the Blender add-on panel.
 
 ## Blender Input Seed
 
