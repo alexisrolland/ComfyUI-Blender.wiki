@@ -140,9 +140,10 @@ The node `Blender Input Load Checkpoints` displays a **combo box** (aka a dropdo
 |--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_checkpoint_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_checkpoint.png) |
 
-The ComfyUI node provides the same features as the native Load Checkpoint node. It inherits from the ComfyUI Python class `nodes.CheckpointLoaderSimple`. In addition, the node provides the following settings:
+The ComfyUI node provides the same features as the native Load Checkpoint node. It inherits from the ComfyUI Python class `nodes.CheckpointLoaderSimple`. The node provides the following settings:
 
 * **group**: Input socket to connect the node to a parent group node.
+* **ckpt_name**: Widget that receives the path of the model on the ComfyUI server.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 
@@ -154,9 +155,11 @@ The node `Blender Input Load Diffusion Model` displays a **combo box** (aka a dr
 |--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_diffusion_model_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_diffusion_model.png) |
 
-The ComfyUI node provides the same features as the native Load Diffusion Model node. It inherits from the ComfyUI Python class `nodes.UNETLoader`. In addition, the node provides the following settings:
+The ComfyUI node provides the same features as the native Load Diffusion Model node. It inherits from the ComfyUI Python class `nodes.UNETLoader`. The node provides the following settings:
 
 * **group**: Input socket to connect the node to a parent group node.
+* **unet_name**: Widget that receives the path of the model on the ComfyUI server.
+* **weight_dtype**: Widget that receives the data type of the model weights.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 
@@ -168,7 +171,7 @@ The node `Blender Input Load Image` displays a custom input in the Blender add-o
 |--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_image_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_image.png) |
 
-The ComfyUI node provides the following settings:
+The ComfyUI node provides the same features as the native Load Image node, except it does not output a mask (see node Blender Input Load Mask for mask usage). It inherits from the ComfyUI Python class `nodes.LoadImage`. The node provides the following settings:
 
 * **group**: Input socket to connect the node to a parent group node.
 * **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
@@ -201,7 +204,10 @@ The node `Blender Input Load LoRA` displays a **combo box** (aka a dropdown list
 
 The ComfyUI node provides the same features as the native Lora Loader Model Only node. It inherits from the ComfyUI Python class `nodes.LoraLoaderModelOnly`. In addition, the node provides the following settings:
 
+* **model**: Input socket to receive the model with which the LoRA is combined.
 * **group**: Input socket to connect the node to a parent group node.
+* **lora_name**: Widget that receives the path of the LoRA on the ComfyUI server.
+* **strength_model**: Strength of the LoRA when it is used.
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 
@@ -213,7 +219,7 @@ The node `Blender Input Load Mask` displays a custom input in the Blender add-on
 |--------------|----------------|
 | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_mask_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_load_mask.png) |
 
-The ComfyUI node provides the following settings:
+The ComfyUI node provides the same features as the native Load Image node, except it only output a mask made from the image alpha channel. It inherits from the ComfyUI Python class `nodes.LoadImage`. The node provides the following settings:
 
 * **group**: Input socket to connect the node to a parent group node.
 * **image**: Widget that receives the path where the image file was uploaded on the ComfyUI server.
