@@ -4,14 +4,15 @@ List of features in the Blender add-on.
 
 [Panels](#panels)
 
-* [Workflow](#workflow)
-* [Inputs](#inputs)
-* [Outputs](#outputs)
-* [Paint](#paint)
+* [Workflow Panel](#workflow-panel)
+* [Inputs Panel](#inputs-panel)
+* [Outputs Panel](#outputs-panel)
+* [Paint Panel](#paint-panel)
 
 [Menus](#menus)
 
-* [File Browser](#file-browser)
+* [Outputs Menu](#outputs-menu)
+* [File Browser Menu](#file-browser-menu)
 
 # Add-on Preferences
 
@@ -41,7 +42,7 @@ The add-on preferences are available from the small gear icon in the workflow pa
 
 # Panels
 
-## Workflow
+## Workflow Panel
 
 The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Workflow`.
 
@@ -65,13 +66,13 @@ The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `W
 - **Stop Workflow**: Send a request to the ComfyUI server to interrupt the current workflow execution.
 - **Clear Queue**: Send a request to the ComfyUI server to remove all pending workflows from the queue.
 
-## Inputs
+## Inputs Panel
 
 The inputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Inputs`.
 
 The inputs panel is automatically composed according to the nodes contained in the selected workflow. For more details about the possible inputs, see the features associated to the ComfyUI custom nodes on this page: [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
 
-## Outputs
+## Outputs Panel
 
 The outputs panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `Outputs`.
 
@@ -82,7 +83,7 @@ The outputs panel displays the generated outputs according to the nodes containe
   - List mode: outputs are displayed as a list.
   - Thumbnail mode: outputs are displayed with thumbnails.
 
-## Paint
+## Paint Panel
 
 The paint panel is available from the Image Editor: Press `N` > `ComfyUI` > `Paint`.
 
@@ -99,7 +100,18 @@ The paint panel is available from the Image Editor: Press `N` > `ComfyUI` > `Pai
 
 # Menus
 
-## File Browser
+## Outputs Menu
+
+The outputs panel provides a contextual menu with the following features for the selected output:
+
+![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/menu_output.png)
+
+- **Import Image**: Import the output image in the Blender scene.
+- **Project Material**: Project the output image on the selected 3D meshes as a material.
+- **Import Workflow**: Reload the workflow used to generate the output.
+- **Send to Input**: Send the image to the corresponding input of the current workflow.
+
+## File Browser Menu
 
 The add-on provides a couple of features in Blender's File Browser:
 
