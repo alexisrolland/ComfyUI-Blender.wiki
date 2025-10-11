@@ -1,57 +1,37 @@
-# Table of Content
+# Getting Started
 
 * [Setup](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Setup)
-* [Usage](#usage)
-  * [Example: ControlNet & 3D Generation](#example-controlnet--3d-generation)
-  * [Example: Inpainting](#example-inpainting)
+* [Usage Examples](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples)
+  * [ControlNet & 3D Generation](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#controlnet--3d-generation)
+  * [Inpainting](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#inpainting)
 * [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
+  * [Input Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#input-nodes)
+    * [Blender Input Boolean](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-boolean)
+    * [Blender Input Combo](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-combo)
+    * [Blender Input Float](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-float)
+    * [Blender Input Group](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-group)
+    * [Blender Input Integer](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-integer)
+    * [Blender Input Load 3D](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-3d)
+    * [Blender Input Load Checkpoint](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-checkpoint)
+    * [Blender Input Load Diffusion Model](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-diffusion-model)
+    * [Blender Input Load Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-image)
+    * [Blender Input Load LoRA](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-lora)
+    * [Blender Input Load Mask](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-mask)
+    * [Blender Input Sampler](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-sampler)
+    * [Blender Input Seed](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-seed)
+    * [Blender Input String](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-string)
+    * [Blender Input String Multiline](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-string-multiline)
+  * [Output Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#output-nodes)
+    * [Blender Output Download 3D](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-download-3d)
+    * [Blender Output Save GLB](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-glb)
+    * [Blender Output Save Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-image)
 * [Blender Add-on Features](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features)
-
-# Usage
-
-1. In ComfyUI, create a workflow using the Blender nodes (see workflow examples in this repository).
-
-    * The Blender nodes are used to define the inputs and outputs to be displayed in the Blender add-on.
-    * The title of the nodes are used as labels in the Blender add-on panel.
-
-![Screenshot ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/screenshot_comfyui.png)
-
-2. Run the workflow to confirm it executes properly.
-
-3. Export the workflow JSON file **in API format**: Top Left Menu > `File` > `Export (API)`.
-
-4. In Blender, import the workflow JSON file (make sure it is in API format): Press `N` > `ComfyUI` > `Import Workflow`.
-
-5. Update the inputs and click on **Run Workflow**.
-
-## Example: ControlNet & 3D Generation
-
-Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I reuse the generated image to generate a 3D mesh using Hunyuan 3D v2.0. I eventually back project the image on the 3D mesh.
-
-First generation using ControlNet:
-
-![Screenshot Blender ControlNet](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_controlnet.png)
-
-Download the workflow here: [example_workflows/SDXL ControlNet.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/SDXL%20ControlNet.json)
-
-See other ControlNet workflow examples for Flux and Qwen in the workflow templates: [example_workflows](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows)
-
-Second generation using image to 3D:
-
-![Screenshot Blender 3D](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_3d.png)
-
-Download the workflow here: [example_workflows/Hunyuan3D v2.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Hunyuan3D%20v2.json)
-
-## Example: Inpainting
-
-Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I inpainted the generated image to change details. I eventually back project the image on the 3D mesh.
-
-![Screenshot Blender ControlNet 2](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_controlnet_2.png)
-
-Download the workflow here: [example_workflows/Qwen Image ControlNet.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Qwen%20Image%20ControlNet.json)
-
-Second generation using inpainting:
-
-![Screenshot Blender Inpainting](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_inpainting.png)
-
-Download the workflow here: [example_workflows/Qwen Image Inpainting.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Qwen%20Image%20Inpainting.json)
+  * [Add-on Preferences](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#add-on-preferences)
+  * [Panels](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#panels)
+    * [Workflow Panel](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#workflow-panel)
+    * [Inputs Panel](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#inputs-panel)
+    * [Outputs Panel](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#outputs-panel)
+    * [Paint Panel](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#paint-panel)
+  * [Menus](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#menus)
+    * [Outputs Menu](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#outputs-menu)
+    * [File Browser Menu](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#file-browser-menu)
