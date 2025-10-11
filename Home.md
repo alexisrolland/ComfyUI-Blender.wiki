@@ -1,3 +1,5 @@
+# Table of Content
+
 * [Setup](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Setup)
 * [Usage Examples](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples)
   * [ControlNet & 3D Generation](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#controlnet--3d-generation)
