@@ -1,3 +1,5 @@
+# Usage
+
 1. In ComfyUI, create a workflow using the Blender nodes (see workflow examples in this repository).
 
     * The Blender nodes are used to define the inputs and outputs to be displayed in the Blender add-on.
@@ -13,23 +15,35 @@
 
 5. Update the inputs and click on **Run Workflow**.
 
-## ControlNet & 3D Generation
+# Examples
 
-Here is an example where I ran a first workflow to generate an image using ControlNet depth. Then I reuse the generated image to generate a 3D mesh using Hunyuan 3D v2.0. I eventually back project the image on the 3D mesh.
+## Depth Map Conditioning
 
-First generation using ControlNet:
+Examples of workflows using depth map conditioning with ControlNet or LoRA.
 
-![Screenshot Blender ControlNet](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_controlnet.png)
+### Flux Depth LoRA
+
+Download the workflow here: [example_workflows/Flux Depth LoRA.json.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Flux%20Depth%20LoRA.json)
+
+![Example Flux Depth LoRA ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_comfyui.png)
+
+![Example Flux Depth LoRA Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_blender.png)
+
+### Stable Diffusion XL ControlNet
 
 Download the workflow here: [example_workflows/SDXL ControlNet.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/SDXL%20ControlNet.json)
 
-See other ControlNet workflow examples for Flux and Qwen in the workflow templates: [example_workflows](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows)
+![Example SDXL ControlNet ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_sdxl_controlnet_comfyui.png)
 
-Second generation using image to 3D:
+![Example SDXL ControlNet Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_sdxl_controlnet_blender.png)
 
-![Screenshot Blender 3D](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/screenshot_blender_3d.png)
+## Hunyuan3D
 
 Download the workflow here: [example_workflows/Hunyuan3D v2.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Hunyuan3D%20v2.json)
+
+![Example Hunyuan3D ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_hunyuan3d_comfyui.png)
+
+![Example Hunyuan3D Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_hunyuan3d_blender.png)
 
 ## Inpainting
 
