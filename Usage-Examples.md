@@ -27,7 +27,7 @@ Download the workflow here: [example_workflows/Flux Depth LoRA.json.json](https:
 
 ![Example Flux Depth LoRA ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_comfyui.png)
 
-![Example Flux Depth LoRA Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_blender.png)
+![Example Flux Depth LoRA Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_blender.png)
 
 ### Stable Diffusion XL ControlNet
 
