@@ -94,8 +94,7 @@ The paint panel is available from the Image Editor: Press `N` > `ComfyUI` > `Pai
   - **Eraser**: A brush used to erase the mask previously painted on the image.
   - **Brush Size**: Control the radius of the brush in pixels. Displayed only when a brush is selected.
   - **Brush Strength**: Control how strong the effect of the brush is when applied. Displayed only when a brush is selected.
-- **Target Input**: A dropdown list of inputs from the selected workflow that can receive the current image. Typically inputs from the custom nodes [Blender Input Load Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-image) or [Blender Input Mask](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-load-mask).
-- **Send Image to Input**: Send the image to the selected target input. The image is uploaded on the ComfyUI server and saved locally in the inputs folder.
+- **Send to Input**: Send the image to the selected target input. The image is uploaded on the ComfyUI server and saved locally in the inputs folder.
 - **Reset Image**: Reload the current image from disk. This erases the painted mask and reset the image to its original state.
 
 # Menus
