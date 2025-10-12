@@ -21,7 +21,7 @@
 
 Examples of workflow using depth map conditioning for Flux.
 
-Download the workflow here: [example_workflows/Flux Depth LoRA.json.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Flux%20Depth%20LoRA.json)
+Download the workflow here: [example_workflows/Flux Depth LoRA.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/Flux%20Depth%20LoRA.json)
 
 ![Example Flux Depth LoRA ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_comfyui.png)
 
