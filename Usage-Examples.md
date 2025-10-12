@@ -29,7 +29,7 @@ In Blender, the image is back projected on the primitive mesh.
 
 ![Example Flux Depth LoRA Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_blender.png)
 
-### Stable Diffusion XL ControlNet
+## Stable Diffusion XL ControlNet
 
 Examples of workflow using depth map conditioning for Stable Diffusion XL.
 
