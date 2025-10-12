@@ -27,6 +27,8 @@ Download the workflow here: [example_workflows/Flux Depth LoRA.json.json](https:
 
 ![Example Flux Depth LoRA ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_comfyui.png)
 
+In Blender, the image is back projected on the primitive mesh.
+
 ![Example Flux Depth LoRA Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_flux_depth_lora_blender.png)
 
 ### Stable Diffusion XL ControlNet
@@ -34,6 +36,8 @@ Download the workflow here: [example_workflows/Flux Depth LoRA.json.json](https:
 Download the workflow here: [example_workflows/SDXL ControlNet.json](https://github.com/alexisrolland/ComfyUI-Blender/blob/main/example_workflows/SDXL%20ControlNet.json)
 
 ![Example SDXL ControlNet ComfyUI](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_sdxl_controlnet_comfyui.png)
+
+In Blender, the image is back projected on the primitive mesh.
 
 ![Example SDXL ControlNet Blender](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/example_sdxl_controlnet_blender.png)
 
