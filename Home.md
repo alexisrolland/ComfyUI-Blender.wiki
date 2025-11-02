@@ -3,14 +3,17 @@
 * [Setup](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Setup)
   * [ComfyUI Setup](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Setup#comfyui-setup)
   * [Install Blender Add-on](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Setup#install-blender-add-on)
+
 * [Usage Examples](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples)
   * [Usage](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#usage)
+  * [Using ComfyUI API Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#using-comfyui-api-nodes)
   * [Examples](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#examples)
     * [Flux Depth LoRA](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#flux-depth-lora)
     * [Stable Diffusion XL ControlNet](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#stable-diffusion-xl-controlnet)
     * [Qwen Image ControlNet](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#qwen-image-controlnet)
     * [Hunyuan3D](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#hunyuan3d)
     * [Inpainting](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Usage-Examples#inpainting)
+
 * [ComfyUI Custom Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes)
   * [Input Nodes](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#input-nodes)
     * [Blender Input Boolean](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-input-boolean)
@@ -32,6 +35,7 @@
     * [Blender Output Download 3D](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-download-3d)
     * [Blender Output Save GLB](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-glb)
     * [Blender Output Save Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-image)
+
 * [Blender Add-on Features](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features)
   * [Add-on Preferences](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#add-on-preferences)
   * [Panels](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#panels)
