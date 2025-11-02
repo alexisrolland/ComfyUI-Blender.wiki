@@ -2,6 +2,9 @@ List of features in the Blender add-on.
 
 [Add-on Preferences](#add-on-preferences)
 
+* [Server Settings](#server-settings)
+* [Folders Settings](#folder-settings)
+
 [Panels](#panels)
 
 * [Workflow Panel](#workflow-panel)
@@ -20,13 +23,20 @@ The add-on preferences are available from the small gear icon in the workflow pa
 
 ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/addon_preferences.png)
 
+## Server Settings
+
 - **Client Id**: Unique identifier generated when the add-on is registered. It is used to identify the Blender add-on when communicating with the ComfyUI server.
   - It is used when creating the WebSocket connection with the ComfyUI server.
   - It is added to the payload key `client_id` when sending a workflow the ComfyUI server endpoint `/prompt`.
   - It can be manually edited to use a custom value rather than the unique identifier automatically generated.
 - **Server Address**: URL of the ComfyUI server.
+- **API Key**: API key to authenticate requests when using ComfyUI API nodes.
 - **Custom HTTP Headers**: This can be used to add custom HTTP headers to the requests sent to the ComfyUI server.
 - **Debug Mode**: Display additional logs in Blender system console, in particular all the WebSocket messages received from the ComfyUI server.
+
+## Folders Settings
+
+- **Use .blend file location**: If True, the workflow, input and output files are stored in the same folder as the .blend file. This requires the .blend file to be saved first.
 - **Base Folder**: Folder path where workflow, input and output folders are created.
   - The default base folder path is `C:\Users\{your_user}\AppData\Roaming\Blender Foundation\Blender\data\comfyui_blender`.
   - It can be manually edited to use a custom path.
