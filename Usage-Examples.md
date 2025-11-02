@@ -15,6 +15,16 @@
 
 5. Update the inputs and click on **Run Workflow**.
 
+# Using ComfyUI API Nodes
+
+Executing workflows with **API nodes** requires an **API key** to be authenticated on Comfy Org servers.
+
+1. Follow this guide to create an API key on Comfy Org website: [Logging in with an API Key](https://docs.comfy.org/interface/user#logging-in-with-an-api-key)
+
+2. Paste the API key in the Blender add-on preferences:
+
+![Update API Key](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/update_api_key.png)
+
 # Examples
 
 ## Flux Depth LoRA
