@@ -23,6 +23,7 @@ List of ComfyUI custom nodes and their corresponding features in the Blender add
 * [Blender Output Download 3D](#blender-output-download-3d)
 * [Blender Output Save GLB](#blender-output-save-glb)
 * [Blender Output Save Image](#blender-output-save-image)
+* [Blender Output String](#blender-output-string)
 
 # Input Nodes
 
