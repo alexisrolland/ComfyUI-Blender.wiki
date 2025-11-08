@@ -360,3 +360,19 @@ The output panel of the Blender add-on provides the following features:
 * **Project Material**: Project the output image on the selected 3D meshes as a material.
 * **Import Workflow**: Reload the workflow used to generate the output.
 * **Send to Input**: Send the image to the corresponding input of the current workflow.
+
+## Blender Output String
+
+The node `Blender Output String` displays a text output in the Blender add-on panel.
+
+| ComfyUI Node | Blender Add-on |
+|--------------|----------------|
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_string_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_output_string.png) |
+
+The ComfyUI node provides the same features as the native Preview Any node. It inherits from the ComfyUI Python class `comfy_extras.nodes_preview_any.PreviewAny`.
+
+The output panel of the Blender add-on provides the following features:
+
+* **Edit Text**: Open the output text in the text editor.
+* **Delete Output**: Delete the output from the Blender add-on panel and from the Blender file. The output file in the `outputs` folder of the Blender add-on is **not** deleted.
+* **Send to Input**: Send the text to the corresponding input of the current workflow.
