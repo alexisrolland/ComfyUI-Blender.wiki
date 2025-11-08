@@ -35,6 +35,7 @@
     * [Blender Output Download 3D](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-download-3d)
     * [Blender Output Save GLB](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-glb)
     * [Blender Output Save Image](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-save-image)
+    * [Blender Output String](https://github.com/alexisrolland/ComfyUI-Blender/wiki/ComfyUI-Custom-Nodes#blender-output-string)
 
 * [Blender Add-on Features](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features)
   * [Add-on Preferences](https://github.com/alexisrolland/ComfyUI-Blender/wiki/Blender-Add%E2%80%90on-Features#add-on-preferences)
