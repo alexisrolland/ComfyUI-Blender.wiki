@@ -116,9 +116,10 @@ The outputs panel provides a contextual menu with the following features for the
 ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/menu_output.png)
 
 - **Import Image**: Import the output image in the Blender scene.
-- **Project Material**: Project the output image on the selected 3D meshes as a material.
 - **Import Workflow**: Reload the workflow used to generate the output.
-- **Send to Input**: Send the image to the corresponding input of the current workflow.
+- **Create Material**: Create an SVBRDF material in the shader graph using the output image.
+- **Project Material**: Project the output image on the selected 3D meshes as a material.
+- **Send to Input**: Send the output to the corresponding input of the current workflow.
 
 ## File Browser Menu
 
