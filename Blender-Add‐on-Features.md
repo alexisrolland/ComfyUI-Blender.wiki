@@ -68,6 +68,7 @@ The workflow panel is available from the 3D Viewport: Press `N` > `ComfyUI` > `W
   - Supported file types are .glb, .json, .png
   - It is possible to import multiple workflow files at once.
   - Workflow files containing non-latin characters in their name are not imported due to Blender's lack of support.
+- **Download Workflows**: Download the workflows from the user's folder on the ComfyUI server. Workflows are automatically converted to API format on the server before the download.
 - **Open Workflows Folder**: Open the workflows folder in the file browser.
 - **Workflow Dropdown List**: Select a workflow to use.
 - **Rename Workflow**: Rename a workflow file.
