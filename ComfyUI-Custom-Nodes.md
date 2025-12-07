@@ -273,7 +273,7 @@ The input panel of the Blender add-on panel provides the following features:
 
 ## Blender Input String
 
-The node `Blender Input String` displays a **text** input in the Blender add-on panel.
+The node `Blender Input String` displays a **text string** input in the Blender add-on panel.
 
 | ComfyUI Node | Blender Add-on |
 |--------------|----------------|
@@ -289,7 +289,7 @@ The ComfyUI node provides the following settings:
 
 ## Blender Input String Multiline
 
-The node `Blender Input String Multiline` displays a **text** input in the Blender add-on panel. Blender does not support the display of multiline input fields but the input can contain a multiline string.
+The node `Blender Input String Multiline` displays a **text object** select list in the Blender add-on panel. Blender does not support the display of multiline input fields but the input can contain a multiline string.
 
 | ComfyUI Node | Blender Add-on |
 |--------------|----------------|
@@ -302,6 +302,12 @@ The ComfyUI node provides the following settings:
 * **order**: Indicate in which order the input is displayed in the Blender add-on panel.
 * **default**: Default value of the input in the Blender add-on panel.
 * **format_path**: If `True` and if the value provided to the node is a path, it will be formatted according the operating system ComfyUI runs on. This is useful for file paths that are contained in subfolders.
+
+The input panel of the Blender add-on panel provides the following features:
+
+* **Select List**: Select the text object to be used as input.
+* **Edit Text**: Open the text object in the text editor.
+* **Delete Input**: Delete the text object.
 
 # Output Nodes
 
