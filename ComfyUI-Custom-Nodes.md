@@ -293,7 +293,7 @@ The node `Blender Input String Multiline` displays a **text object** select list
 
 | ComfyUI Node | Blender Add-on |
 |--------------|----------------|
-| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string_multiline_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string.png) |
+| ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string_multiline_node.png) | ![](https://github.com/alexisrolland/ComfyUI-Blender-Doc/blob/main/assets/blender_input_string_multiline.png) |
 
 The ComfyUI node provides the following settings:
 
