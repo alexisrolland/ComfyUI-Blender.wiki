@@ -19,7 +19,7 @@
 
 Executing workflows with **API nodes** requires an **API key** to be authenticated on Comfy Org servers.
 
-1. Follow this guide to create an API key on Comfy Org website: [Logging in with an API Key](https://docs.comfy.org/interface/user#logging-in-with-an-api-key)
+1. Follow this guide to create an API key on Comfy Org website: [Logging in with an API Key](https://docs.comfy.org/account/login#logging-in-with-an-api-key)
 
 2. Paste the API key in the Blender add-on preferences:
 
